@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Talking App"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.TalkingApp">
+
+        <activity
+            android:name="com.kazy.talkingapp.DashboardActivity"
+            android:exported="false" />
+
+        <activity
+            android:name="com.kazy.talkingapp.RegisterActivity"
+            android:exported="false" />
+
+        <activity
+            android:name="com.kazy.talkingapp.ForgotPasswordActivity"
+            android:exported="false" />
+
+        <activity
+            android:name="com.kazy.talkingapp.LoginActivity"
+            android:exported="true">   <!-- REQUIRED because it has an intent filter -->
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+    </application>
+
+
+</manifest>

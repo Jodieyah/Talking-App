@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "846426254084",
+    "project_id": "finals-8a708",
+    "storage_bucket": "finals-8a708.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:846426254084:android:8263ff2caa26356a69fe51",
+        "android_client_info": {
+          "package_name": "com.kazy.talkingapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_TAkmRepeNbLRmgzj9lC1lg5j8XoaFFA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:846426254084:android:2e13324f1acb193569fe51",
+        "android_client_info": {
+          "package_name": "com.jodie.calculator"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_TAkmRepeNbLRmgzj9lC1lg5j8XoaFFA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

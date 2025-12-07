@@ -1,0 +1,19 @@
+<resources>
+
+    <!-- Rounded Material Button -->
+    <style name="RoundedButtonStyle" parent="Widget.MaterialComponents.Button">
+        <item name="shapeAppearanceOverlay">@style/RoundedCorners</item>
+    </style>
+
+    <style name="RoundedCorners">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">24dp</item>
+    </style>
+
+    <style name="PinkTextInput" parent="Widget.MaterialComponents.TextInputEditText.OutlinedBox">
+        <item name="android:textColor">@color/text_dark</item>          <!-- inside text -->
+        <item name="android:textColorHint">@color/pastel_pink_dark</item> <!-- hint text -->
+    </style>
+
+
+</resources>
